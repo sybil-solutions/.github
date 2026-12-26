@@ -6,7 +6,6 @@
 
 **A place for all things AI.**
 
-Founded by **[Sherif Cherfa (0xSero)](https://github.com/0xSero)** · [sybilsolutions.ai](https://sybilsolutions.ai) · [@0xSero](https://x.com/0xSero)
 
 [![Website](https://img.shields.io/badge/website-sybilsolutions.ai-1f6feb?style=flat-square&logo=github&logoColor=white)](https://sybilsolutions.ai)
 [![X](https://img.shields.io/badge/@0xsero-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/0xsero)
